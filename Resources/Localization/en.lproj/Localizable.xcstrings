@@ -1,0 +1,726 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "chat.navigation.title" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Assistant"
+          }
+        }
+      }
+    },
+    "chat.input.placeholder" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Type your message..."
+          }
+        }
+      }
+    },
+    "chat.send" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send"
+          }
+        }
+      }
+    },
+    "chat.suggestions.title" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suggestions"
+          }
+        }
+      }
+    },
+    "chat.suggestion.amh" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What does AMH mean?"
+          }
+        }
+      }
+    },
+    "chat.suggestion.breathing" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "4-7-8 breathing exercise"
+          }
+        }
+      }
+    },
+    "chat.suggestion.cycle" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How to calculate my cycle?"
+          }
+        }
+      }
+    },
+    "chat.suggestion.ovulation" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When is my ovulation?"
+          }
+        }
+      }
+    },
+    "home.navigation.title" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Home"
+          }
+        }
+      }
+    },
+    "home.welcome.title" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hello! 👋"
+          }
+        }
+      }
+    },
+    "home.welcome.subtitle" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your fertility and emotional wellness assistant"
+          }
+        }
+      }
+    },
+    "home.mood.today.title" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your mood today"
+          }
+        }
+      }
+    },
+    "home.mood.score.label" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Score"
+          }
+        }
+      }
+    },
+    "home.mood.breathing.label" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Breathing"
+          }
+        }
+      }
+    },
+    "home.mood.no.entry" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You haven't recorded your mood today"
+          }
+        }
+      }
+    },
+    "home.mindfulness.last.title" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last mindfulness session"
+          }
+        }
+      }
+    },
+    "home.mindfulness.no.sessions" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You haven't completed sessions yet"
+          }
+        }
+      }
+    },
+    "home.trends.title" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weekly trends"
+          }
+        }
+      }
+    },
+    "home.trends.insufficient.data" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You need more data to see trends"
+          }
+        }
+      }
+    },
+    "home.actions.title" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quick actions"
+          }
+        }
+      }
+    },
+    "home.actions.record.mood" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Record mood"
+          }
+        }
+      }
+    },
+    "home.actions.start.session" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start session"
+          }
+        }
+      }
+    },
+    "home.actions.chat" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chat"
+          }
+        }
+      }
+    },
+    "home.actions.insights" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "View insights"
+          }
+        }
+      }
+    },
+    "onboarding.title" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welcome to Gynevia"
+          }
+        }
+      }
+    },
+    "onboarding.back" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back"
+          }
+        }
+      }
+    },
+    "onboarding.next" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next"
+          }
+        }
+      }
+    },
+    "onboarding.finish" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finish"
+          }
+        }
+      }
+    },
+    "onboarding.welcome.title" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welcome to Gynevia!"
+          }
+        }
+      }
+    },
+    "onboarding.welcome.subtitle" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your companion on the fertility and emotional wellness journey"
+          }
+        }
+      }
+    },
+    "onboarding.feature.chatbot" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI-powered educational assistant to answer your questions"
+          }
+        }
+      }
+    },
+    "onboarding.feature.mood" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mood and symptom tracking"
+          }
+        }
+      }
+    },
+    "onboarding.feature.mindfulness" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mindfulness sessions and breathing exercises"
+          }
+        }
+      }
+    },
+    "onboarding.feature.insights" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analysis and correlations of your data"
+          }
+        }
+      }
+    },
+    "onboarding.locale.title" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose your language"
+          }
+        }
+      }
+    },
+    "onboarding.locale.subtitle" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select the language you prefer to use the app in"
+          }
+        }
+      }
+    },
+    "onboarding.terms.title" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terms and Privacy"
+          }
+        }
+      }
+    },
+    "onboarding.terms.subtitle" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Please read and accept the following terms"
+          }
+        }
+      }
+    },
+    "onboarding.terms.acceptance" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I accept the terms and conditions of use"
+          }
+        }
+      }
+    },
+    "onboarding.privacy.acceptance" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I accept the privacy policy"
+          }
+        }
+      }
+    },
+    "onboarding.medical.acceptance" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I have read and understand the medical disclaimer"
+          }
+        }
+      }
+    },
+    "onboarding.medical.disclaimer" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This app does not replace professional medical consultation. Always consult with your doctor for any health concerns."
+          }
+        }
+      }
+    },
+    "onboarding.completion.title" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All set!"
+          }
+        }
+      }
+    },
+    "onboarding.completion.subtitle" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You can now start using Gynevia"
+          }
+        }
+      }
+    },
+    "onboarding.completion.features" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Available features"
+          }
+        }
+      }
+    },
+    "onboarding.completion.features.description" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Educational chat • Mood tracking • Mindfulness • Insights and analysis"
+          }
+        }
+      }
+    },
+    "medical.disclaimer.title" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Important Medical Disclaimer"
+          }
+        }
+      }
+    },
+    "medical.disclaimer.important" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⚠️ IMPORTANT INFORMATION"
+          }
+        }
+      }
+    },
+    "medical.disclaimer.description" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This app is designed to provide educational information and wellness tools. It is NOT a substitute for professional medical care."
+          }
+        }
+      }
+    },
+    "medical.disclaimer.provides.title" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What this app DOES provide:"
+          }
+        }
+      }
+    },
+    "medical.disclaimer.provides.education" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Educational information about fertility and reproductive health"
+          }
+        }
+      }
+    },
+    "medical.disclaimer.provides.tracking" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Symptom and mood tracking"
+          }
+        }
+      }
+    },
+    "medical.disclaimer.provides.mindfulness" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mindfulness exercises and breathing techniques"
+          }
+        }
+      }
+    },
+    "medical.disclaimer.provides.support" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Emotional support and wellness resources"
+          }
+        }
+      }
+    },
+    "medical.disclaimer.not.provides.title" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What this app does NOT provide:"
+          }
+        }
+      }
+    },
+    "medical.disclaimer.not.provides.diagnosis" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Medical diagnoses or clinical evaluations"
+          }
+        }
+      }
+    },
+    "medical.disclaimer.not.provides.treatment" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Medical treatments or prescriptions"
+          }
+        }
+      }
+    },
+    "medical.disclaimer.not.provides.medical.advice" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Specific medical advice for your case"
+          }
+        }
+      }
+    },
+    "medical.disclaimer.not.provides.emergency" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Emergency care or medical emergencies"
+          }
+        }
+      }
+    },
+    "medical.disclaimer.seek.help.title" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When to seek medical help:"
+          }
+        }
+      }
+    },
+    "medical.disclaimer.seek.help.description" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If you experience any of these symptoms, seek immediate medical attention:"
+          }
+        }
+      }
+    },
+    "medical.disclaimer.seek.help.severe.pain" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Severe or unusual pain in the pelvic area"
+          }
+        }
+      }
+    },
+    "medical.disclaimer.seek.help.abnormal.bleeding" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abnormal or excessive bleeding"
+          }
+        }
+      }
+    },
+    "medical.disclaimer.seek.help.mood.changes" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drastic changes in mood or suicidal thoughts"
+          }
+        }
+      }
+    },
+    "medical.disclaimer.seek.help.other.concerns" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Any other medical concerns or unusual symptoms"
+          }
+        }
+      }
+    },
+    "medical.disclaimer.emergency.title" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Emergency Contacts:"
+          }
+        }
+      }
+    },
+    "medical.disclaimer.emergency.ambulance" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ambulance"
+          }
+        }
+      }
+    },
+    "medical.disclaimer.emergency.mental.health" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mental Health Hotline"
+          }
+        }
+      }
+    },
+    "medical.disclaimer.privacy.title" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Privacy and Data:"
+          }
+        }
+      }
+    },
+    "medical.disclaimer.privacy.description" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All your data is stored locally on your device. We do not share personal information with third parties. You can export or delete your data at any time from settings."
+          }
+        }
+      }
+    },
+    "medical.disclaimer.navigation.title" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Medical Disclaimer"
+          }
+        }
+      }
+    },
+    "medical.disclaimer.close" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

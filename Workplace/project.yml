@@ -1,0 +1,27 @@
+name: FertilityAgent
+options:
+  bundleIdPrefix: com.fertilityagent
+  deploymentTarget:
+    iOS: 15.0
+targets:
+  FertilityAgent:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+    settings:
+      base:
+        INFOPLIST_FILE: Sources/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.fertilityagent.app
+    info:
+      path: Sources/Info.plist
+      properties:
+        CFBundleName: FertilityAgent
+        CFBundleDisplayName: Fertility Agent
+        CFBundlePackageType: APPL
+        CFBundleShortVersionString: 1.0.0
+        CFBundleVersion: 1
+        UILaunchStoryboardName: LaunchScreen
+        UIMainStoryboardFile: Main
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
